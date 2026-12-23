@@ -5,3 +5,6 @@
 * Can adapt dynamically a date pattern if the given date pattern does not fit
 
 This component is available on Talend Exchange: http://exchange.talend.com
+
+## Compatibility
+The component works with Talend Studio and with [Talaxie](https://talaxie.github.io/) ([talaxie.deilink.fr](https://talaxie.deilink.fr)), the open source alternative to Talend Studio.
