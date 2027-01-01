@@ -42,7 +42,7 @@ public class TestQuotaIssue {
 		de.jlo.talendcomp.flatfileimport.Importer tFileInputTextFlat_1 = new de.jlo.talendcomp.flatfileimport.Importer();
 		tFileInputTextFlat_1.setDebug(true);
 		tFileInputTextFlat_1
-				.setImportFile("/Volumes/Data/Talend/testdata/text/single_quota_issue/TRANS_DAILY_20160125.txt");
+				.setImportFile("/Users/jlolling/development/testdata/text/single_quota_issue/TRANS_DAILY_20160125.txt");
 		globalMap.put("tFileInputTextFlat_1_FILENAME",
 				tFileInputTextFlat_1.getImportFile());
 		tFileInputTextFlat_1.skipBOM(false);

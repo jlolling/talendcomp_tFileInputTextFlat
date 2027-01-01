@@ -86,7 +86,7 @@ public class TestMultiLineFieldSupport {
 		de.jlo.talendcomp.flatfileimport.Importer tFileInputTextFlat_1 = new de.jlo.talendcomp.flatfileimport.Importer();
 		tFileInputTextFlat_1.setDebug(true);
 		tFileInputTextFlat_1
-				.setImportFile("/Volumes/Data/Talend/testdata/text/flat/output.csv");
+				.setImportFile("/Users/jlolling/development/testdata/text/flat/output.csv");
 		globalMap.put("tFileInputTextFlat_1_FILENAME",
 				tFileInputTextFlat_1.getImportFile());
 		tFileInputTextFlat_1.skipBOM(false);
