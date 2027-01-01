@@ -20,7 +20,7 @@ public class Test {
 		de.jlo.talendcomp.flatfileimport.Importer tFileInputTextFlat_2 = new de.jlo.talendcomp.flatfileimport.Importer();
 		tFileInputTextFlat_2.setDebug(true);
 		tFileInputTextFlat_2
-				.setImportFile("/private/var/testdata/text/different_schemas/regex/Input_File.csv");
+				.setImportFile("/Users/jlolling/development/testdata/text/different_schemas/regex/Input_File.csv");
 		tFileInputTextFlat_2.setFileCharset("UTF-8");
 		tFileInputTextFlat_2.skipBOM(false);
 		tFileInputTextFlat_2.setSkipEmptyLines(false);

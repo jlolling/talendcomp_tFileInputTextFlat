@@ -103,7 +103,7 @@ public class TestImport {
 	public static void testDifferentFieldOrder() {
 		Importer importer = new Importer();
 		importer.setDebug(false);
-		importer.setImportFile("/private/var/testdata/text/different_schemas/test_jan.csv");
+		importer.setImportFile("/Users/jlolling/development/testdata/text/different_schemas/test_jan.csv");
 		importer.setFileCharset("UTF-8");
 		int pos = 0;
 		importer.addFieldDescription(FieldDescription.createDelimited("f1", "String", true, pos++, 0, null, null, false, false, null, null));
@@ -148,7 +148,7 @@ public class TestImport {
 	public static void testConfigureFieldByRegex() {
 		Importer importer = new Importer();
 		importer.setDebug(false);
-		importer.setImportFile("/private/var/testdata/text/different_schemas/test_schema2.csv");
+		importer.setImportFile("/Users/jlolling/development/testdata/text/different_schemas/test_schema2.csv");
 		importer.setFileCharset("UTF-8");
 		int pos = 0;
 		importer.addFieldDescription(FieldDescription.createDelimited("customer.Type", "String", true, pos++, 0, null, null, false, false, null, null));
@@ -240,7 +240,7 @@ public class TestImport {
 		de.jlo.talendcomp.flatfileimport.Importer tFileInputTextFlat_2 = new de.jlo.talendcomp.flatfileimport.Importer();
 		tFileInputTextFlat_2.setDebug(false);
 		tFileInputTextFlat_2
-				.setImportFile("/private/var/testdata/text/different_schemas/test2.txt");
+				.setImportFile("/Users/jlolling/development/testdata/text/different_schemas/test2.txt");
 		tFileInputTextFlat_2.setFileCharset("ISO-8859-15");
 		tFileInputTextFlat_2.setSkipEmptyLines(true);
 		tFileInputTextFlat_2.setHasHeaderRow(true);
@@ -499,7 +499,7 @@ public class TestImport {
 	
 	public static void test2() throws Exception {
 		Importer importer = new Importer();
-		importer.setImportFile("/var/testdata/text/bigdecimal_de.csv");
+		importer.setImportFile("/Users/jlolling/development/testdata/text/bigdecimal_de.csv");
 		importer.setFileCharset("UTF-8");
 		importer.addFieldDescription(FieldDescription.createDelimited("value", "BigDecimal", false, 0, 0, "de", null, false, false, null, null));
 		importer.addFieldDescription(FieldDescription.createDelimited("value", "Double", false, 1, 0, "de", null, false, false, null, null));
@@ -524,7 +524,7 @@ public class TestImport {
 	
 	public static void testBOM() {
 		Importer importer = new Importer();
-		importer.setImportFile("/var/testdata/text/bom_test.txt");
+		importer.setImportFile("/Users/jlolling/development/testdata/text/bom_test.txt");
 		importer.setFileCharset("UTF-8");
 		importer.addFieldDescription(FieldDescription.createDelimited("content", "String", false, 0, 0, null, null, false, false, null, null));
 		importer.setDelimiter("|");
